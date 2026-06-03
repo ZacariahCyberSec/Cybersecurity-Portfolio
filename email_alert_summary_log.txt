@@ -1,0 +1,134 @@
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/projects/email_alert_summary.py", line 22, in <module>
+    yag.send(
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 156, in send
+    self.login()
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 210, in login
+    self._login(self.credentials)
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 217, in _login
+    self.smtp = self.connection(self.host, self.port, **self.kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 7] No address associated with hostname
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/projects/email_alert_summary.py", line 22, in <module>
+    yag.send(
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 156, in send
+    self.login()
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 210, in login
+    self._login(self.credentials)
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 217, in _login
+    self.smtp = self.connection(self.host, self.port, **self.kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 7] No address associated with hostname
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/projects/email_alert_summary.py", line 22, in <module>
+    yag.send(
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 156, in send
+    self.login()
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 210, in login
+    self._login(self.credentials)
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 217, in _login
+    self.smtp = self.connection(self.host, self.port, **self.kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 7] No address associated with hostname
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/projects/email_alert_summary.py", line 22, in <module>
+    yag.send(
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 156, in send
+    self.login()
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 210, in login
+    self._login(self.credentials)
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/yagmail/sender.py", line 217, in _login
+    self.smtp = self.connection(self.host, self.port, **self.kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 7] No address associated with hostname
+Alert summary email sent to: zacariah.cybersec@gmail.com, t.nyandoro@yahoo.com with attachments: ['/data/data/com.termux/files/home/cybersec-portfolio/cron_job_log.txt']

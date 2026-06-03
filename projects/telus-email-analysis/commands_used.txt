@@ -1,0 +1,12 @@
+# Commands Used in Investigation
+
+pkg update && pkg upgrade
+pkg install whois dnsutils curl
+
+dig cyberscout.com
+dig mycybercentre.com
+
+whois cyberscout.com
+whois mycybercentre.com
+
+curl -I https://mycybercentre.com

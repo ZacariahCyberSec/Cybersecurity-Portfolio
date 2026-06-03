@@ -1,0 +1,90 @@
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/cybersec-portfolio/email_logs.py", line 20, in <module>
+    ✅ The system has completed its scheduled daily task at {datetime.datetime.now().strftime('%H:%M:%S')}.
+                                                             ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
