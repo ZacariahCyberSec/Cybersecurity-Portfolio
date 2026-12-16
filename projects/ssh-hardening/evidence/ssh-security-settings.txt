@@ -1,0 +1,5 @@
+listenaddress 127.0.0.1:22
+listenaddress [::1]:22
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no

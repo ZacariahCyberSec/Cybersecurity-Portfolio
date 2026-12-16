@@ -15,7 +15,7 @@ Welcome to my hands-on cybersecurity project portfolio. Below is a collection of
 | `send_full_report.py`       | Automatically sends email alerts                      | 📧 Email report sent daily    |
 | `threat_tracker.py`         | Tracks threat actor news from BleepingComputer & DarkFeed | `combined_threat_report.txt` |
 | `crontab`                   | Used to schedule daily automated reports              | Runs @06:00 and @08:00        |
-
+| SSH Hardening | `projects/ssh-hardening/` | Secures Ubuntu SSH using public-key authentication, disables password and root login, restricts SSH to localhost, and applies UFW firewall rules. |
 ---
 
 ### 📬 Contact

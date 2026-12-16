@@ -10,7 +10,35 @@
 > — Zacariah
 
 # Threat Tracker Script
+---
 
+# SSH Hardening and Security Audit
+
+This project demonstrates practical Linux server hardening
+using OpenSSH and UFW on Ubuntu 22.04.5 LTS.
+
+## Security Implementations
+
+- Public-key authentication enabled.
+- Password authentication disabled.
+- Root SSH login disabled.
+- SSH restricted to localhost.
+- UFW firewall enabled.
+- Default incoming traffic policy set to deny.
+
+## Validation
+
+- SSH configuration tested using `sshd -t`.
+- Public-key authentication tested successfully.
+- SSH service status verified.
+- Listening addresses inspected.
+- Firewall rules inspected.
+
+## Project Files
+
+- [Project Documentation](projects/ssh-hardening/README.md)
+- [SSH Hardening Audit](projects/ssh-hardening/SSH-Hardening-Audit.md)
+- Evidence directory: `projects/ssh-hardening/evidence/`
 This Python script logs your current public IP address and DNS resolver while securely connected to Proton VPN, then fetches and saves threat intelligence data from an external feed.
 
 ## Features

@@ -1,0 +1,21 @@
+● ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/lib/systemd/system/ssh.service; disabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-12-16 16:29:00 SAST; 24min ago
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+    Process: 106913 ExecStartPre=/usr/sbin/sshd -t (code=exited, status=0/SUCCESS)
+   Main PID: 106915 (sshd)
+      Tasks: 1 (limit: 4348)
+     Memory: 1.7M
+        CPU: 52ms
+     CGroup: /system.slice/ssh.service
+             └─106915 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+
+Dec 16 16:29:00 zacariah-soc systemd[1]: ssh.service: Deactivated successfully.
+Dec 16 16:29:00 zacariah-soc systemd[1]: Stopped OpenBSD Secure Shell server.
+Dec 16 16:29:00 zacariah-soc systemd[1]: Starting OpenBSD Secure Shell server...
+Dec 16 16:29:00 zacariah-soc sshd[106915]: Server listening on ::1 port 22.
+Dec 16 16:29:00 zacariah-soc sshd[106915]: Server listening on 127.0.0.1 port 22.
+Dec 16 16:29:00 zacariah-soc systemd[1]: Started OpenBSD Secure Shell server.
+Dec 16 16:38:34 zacariah-soc sshd[107026]: Accepted publickey for zacariah from 127.0.0.1 port 53916 ssh2: ED25519 SHA256:IfwSCuU+iWjpxiYu+WdfQvCHYVZrPLZzJ8Yz689u11A
+Dec 16 16:38:34 zacariah-soc sshd[107026]: pam_unix(sshd:session): session opened for user zacariah(uid=1000) by (uid=0)
